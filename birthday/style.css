@@ -1,0 +1,125 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  overflow: hidden;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+
+.hero h1 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 700;
+}
+
+.hero h2 {
+  margin-top: 10px;
+  font-size: clamp(1.5rem, 4vw, 2.5rem);
+}
+
+.hero p {
+  margin-top: 15px;
+  font-size: 1rem;
+  max-width: 500px;
+}
+
+/* BUTTON */
+.love-btn {
+  margin-top: 25px;
+  padding: 14px 32px;
+  border: none;
+  border-radius: 30px;
+  background: white;
+  color: #ff4d6d;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.08); }
+  100% { transform: scale(1); }
+}
+
+/* FLOATING HEARTS */
+.hearts::before {
+  content: "💖 💕 ❤️ 💗 💞";
+  position: absolute;
+  width: 100%;
+  text-align: center;
+  font-size: 2rem;
+  animation: float 12s linear infinite;
+  opacity: 0.6;
+}
+
+@keyframes float {
+  0% { transform: translateY(100vh); }
+  100% { transform: translateY(-120vh); }
+}
+
+/* POPUP */
+.popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 100%;
+  background: rgba(0,0,0,0.6);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.popup-content {
+  background: white;
+  border-radius: 20px;
+  padding: 25px;
+  max-width: 400px;
+  text-align: center;
+}
+
+.popup-content h3 {
+  color: #ff4d6d;
+  margin-bottom: 10px;
+}
+
+.popup-content p {
+  font-size: 0.95rem;
+  color: #333;
+}
+
+.popup-content button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: none;
+  background: #ff4d6d;
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/* MOBILE FIXES */
+@media (max-width: 480px) {
+  .hero p {
+    font-size: 0.9rem;
+  }
+}

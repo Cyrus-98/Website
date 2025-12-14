@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday ❤️</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <!-- AOS Animations -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Floating Hearts -->
+  <div class="hearts"></div>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1 data-aos="zoom-in">Happy Birthday 🎂</h1>
+
+    <h2>
+      <span id="typed"></span>
+    </h2>
+
+    <p data-aos="fade-up" data-aos-delay="400">
+      You make my world brighter every single day 💕
+    </p>
+
+    <button class="love-btn" onclick="showMessage()">
+      Tap for Surprise 🎁
+    </button>
+  </section>
+
+  <!-- Hidden Message -->
+  <div class="popup" id="popup">
+    <div class="popup-content">
+      <h3>💖 For You 💖</h3>
+      <p>
+        No matter the distance, my heart is always with you.  
+        I promise to celebrate many more birthdays together ❤️
+      </p>
+      <button onclick="closeMessage()">Close ✨</button>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
